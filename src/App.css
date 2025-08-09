@@ -1,0 +1,144 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+.table-green th {
+  background-color: green !important;
+  color: white !important;
+}
+
+
+body {
+  background-color: #f4f6f9;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+
+h1 {
+  font-weight: 700;
+  color: #2c3e50;
+}
+
+h2 {
+  font-weight: 600;
+  color: #16a085;
+}
+
+/* Tabla */
+.table {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.table thead {
+  background: linear-gradient(90deg, #16a085, #1abc9c);
+  color: white;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+  background-color: #f9f9f9;
+}
+
+.table-hover tbody tr:hover {
+  background-color: #e8f8f5;
+  transition: background 0.3s ease;
+}
+
+.table td, .table th {
+  vertical-align: middle;
+  padding: 12px;
+  text-align: center;
+}
+
+
+.pagination .page-item .page-link {
+  color: #16a085;
+  border: 1px solid #16a085;
+  transition: all 0.3s ease;
+}
+
+.pagination .page-item.active .page-link {
+  background-color: #16a085;
+  border-color: #16a085;
+  color: white;
+}
+
+.pagination .page-item .page-link:hover {
+  background-color: #1abc9c;
+  color: white;
+}
+
+.container {
+  max-width: 1000px;
+}
+
+
+.titulo-bolsa {
+  font-weight: 700;
+  font-size: 2rem;
+  color: #2c3e50;
+  text-align: center;
+  background: green;
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+
+.subtitulo-ticker {
+  font-weight: 600;
+  font-size: 1.5rem;
+  color: #16a085;
+  text-align: center;
+  margin-bottom: 15px;
+  letter-spacing: 5px;
+  border-bottom: 2px solid #1abc9c;
+  padding-bottom: 5px;
+}
